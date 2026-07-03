@@ -1,0 +1,4 @@
+instruction,change_type,cache_behavior
+FROM alpine,unchanged,CACHE_REUSED
+COPY message.txt /message.txt,unchanged,CACHE_REUSED
+RUN apk add --no-cache curl wget,edited,CACHE_INVALIDATED
